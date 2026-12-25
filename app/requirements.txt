@@ -1,0 +1,10 @@
+# Everything live_test.py needs. Wheels only: pip never tries to compile anything.
+# The Raspberry Pi 4 (aarch64) has its own versions: MediaPipe 1.2.3 crashes on its processor ("compiled with aes enabled"), 0.10.18 runs.
+--only-binary=:all:
+mediapipe==1.2.3; platform_machine != "aarch64"
+opencv-contrib-python==5.1.0.95; platform_machine != "aarch64"
+numpy==2.5.5; platform_machine != "aarch64"
+mediapipe==0.10.18; platform_machine == "aarch64"
+opencv-contrib-python==4.11.0.86; platform_machine == "aarch64"
+numpy==1.26.4; platform_machine == "aarch64"
+ai-edge-litert==2.4.1

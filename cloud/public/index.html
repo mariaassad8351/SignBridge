@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SignBridge</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="visit">
+<header>
+  <b>SignBridge</b>
+  <span id="date"></span>
+  <span id="link">connecting</span>
+  <nav><button id="fresh">New visit</button></nav>
+</header>
+
+<p id="help" hidden><span></span> <button>Seen</button></p>
+
+<main>
+  <section id="caption">
+    <h2>Doctor says</h2>
+    <p id="words">&nbsp;</p>
+    <p id="note"></p>
+    <button id="talk">Hold to speak<small>or hold the space bar</small></button>
+  </section>
+
+  <section id="record">
+    <h2>This visit</h2>
+    <ol id="lines"></ol>
+  </section>
+</main>
+
+<dialog id="code"><form method="dialog"><p></p><input autocomplete="off" aria-label="Access code" required> <button>Open</button></form></dialog>
+<script type="module" src="visit.js"></script>
+</body>
+</html>

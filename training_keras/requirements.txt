@@ -1,0 +1,6 @@
+tensorflow
+tensorboard
+pandas
+scipy
+scikit-learn
+matplotlib

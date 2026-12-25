@@ -1,0 +1,21 @@
+# Private: never upload these
+app/cloud.json
+training/data/
+dataset/
+
+# Made by the programs
+.venv/
+.uv/
+.python/
+__pycache__/
+hand_landmarker.task
+results/
+app/results/
+training_keras/logs/
+training_keras/models/
+training_keras/pi_model/
+training_keras/results.json
+training_keras/confusion_matrix.png
+node_modules/
+.wrangler/
+.dev.vars
